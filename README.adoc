@@ -1,0 +1,12 @@
+= Reproducible-Jars: an exploration of JDK reproducibility with Nix
+
+This repository is for exploratory work on improving https://reproducible-builds.org[reproducibility] and https://www.bootstrappable.org[bootstrappability] in the JDK ecosystem using functional package managers, such as https://nixos.org[Nix] and https://guix.gnu.org[Guix]. The initial focus will be on Nix, but we will be looking closely at Guix because it has prioritized and https://bootstrappable.org/projects/java.html[achieved] greater bootstrappability than Nix has. We also hope that future work in this repository may contribute to Guix as well as Nix.
+
+== Build Tools
+
+An important part of bootstrappabiilty, is having the build tools themselves be built reproducibly and from source. See link:openjdk-build-tools.adoc[Bootstrappable OpenJDK Build Tools]
+
+== References
+
+TBD.
+

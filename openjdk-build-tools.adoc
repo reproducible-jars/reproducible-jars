@@ -1,0 +1,41 @@
+= Bootstrappable OpenJDK Build Tools
+
+
+== Bootstrappability Status Matrix
+
+Bootstrappability status of major build tools. If you see something incorrect or incomplete please https://github.com/reproducible-jars/reproducible-jars/issues[open an issue].
+
+|===
+|Name |Provides Bootstrap |Nixpkgs |Guix |Debian |Notes
+
+|Apache Ant
+| ✅ https://ant.apache.org/manual/install.html#buildingant[Instructions]
+| ❌ https://search.nixos.org/packages?channel=unstable&query=ant#show=ant[v1.10.15]
+| ✅ https://packages.guix.gnu.org/packages/ant/1.10.17/[1.10.17]
+| ✅ https://packages.debian.org/en/stable/ant[1.10.x]
+| `bootstrap.sh`
+
+|Maven
+| ✅ https://maven.apache.org/guides/development/guide-building-maven.html#building-maven-core[Instructions]
+| ❌ https://search.nixos.org/packages?channel=unstable&query=maven#show=maven[v3.9.12]
+| ✅ https://packages.guix.gnu.org/packages/maven/3.9.0/[v3.9.0]
+| ✅ https://packages.debian.org/en/stable/maven[v3.9.x]
+| Ant -> Maven 3.3 -> Maven
+
+|Gradle
+| ❌  https://github.com/gradle/gradle/issues/26516[Not planned]
+| ❌  https://search.nixos.org/packages?channel=unstable&query=gradle#show=gradle_9[v9.4.1]
+| ❌
+| ⚠️  https://packages.debian.org/en/stable/gradle[v4.4.x]
+|
+
+|===
+
+
+Legend:
+
+✅ - bootstrapped
+
+⚠️ - partially bootstrapped or obsolete version
+
+❌ - not bootstrapped
